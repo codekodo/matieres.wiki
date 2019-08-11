@@ -1,1 +1,1 @@
-Welcome to the matieres wiki!
+* Mathématiques
